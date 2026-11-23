@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-23T11:00:20+03:00",
+ "guncelleme": "2026-11-23T14:01:03+03:00",
  "bas": "2026-11-23",
  "bit": "2026-12-14",
  "etkinlikler": [
@@ -58,6 +58,20 @@
    "yer": "İşletme Fakültesi I2 Binası 128 nolu derslik",
    "key": "22971@2026-11-24",
    "ilk_gorulme": "2026-11-20T19:31:20+03:00"
+  },
+  {
+   "id": 23001,
+   "ad": "Denetim Masası: Kamu Oturumu",
+   "sahip": "Denetim Kulübü",
+   "tur": "Panel",
+   "bas": "2026-11-24",
+   "bit": "2026-11-24",
+   "s1": "13:00",
+   "s2": "15:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23001.html?k=takvim",
+   "yer": "İşletme Fakültesi Konferans Salonu",
+   "key": "23001@2026-11-24",
+   "ilk_gorulme": "2026-11-23T14:01:03+03:00"
   },
   {
    "id": 22907,
