@@ -1,7 +1,7 @@
 {
- "guncelleme": "2026-11-29T02:04:58+03:00",
- "bas": "2026-11-29",
- "bit": "2026-12-20",
+ "guncelleme": "2026-11-30T22:27:04+03:00",
+ "bas": "2026-11-30",
+ "bit": "2026-12-21",
  "etkinlikler": [
   {
    "id": 22981,
@@ -16,6 +16,34 @@
    "yer": "RTE Külliyesi Genç Ofis",
    "key": "22981@2026-11-30",
    "ilk_gorulme": "2026-11-21T02:00:03+03:00"
+  },
+  {
+   "id": 23076,
+   "ad": "Duygularımla Temasta: Dışavurumcu Sanat Terapileri Temelli Atölyesi",
+   "sahip": "Cansağlığı Kulübü",
+   "tur": "Dinleti",
+   "bas": "2026-12-01",
+   "bit": "2026-12-01",
+   "s1": "10:30",
+   "s2": "12:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23076.html?k=takvim",
+   "yer": "Genç Ofis",
+   "key": "23076@2026-12-01",
+   "ilk_gorulme": "2026-11-30T22:27:04+03:00"
+  },
+  {
+   "id": 23066,
+   "ad": "Kolektiva Girişimcilik ve İşletme Zirvesi",
+   "sahip": "Kolektif Ağ Kulübü",
+   "tur": "Panel",
+   "bas": "2026-12-01",
+   "bit": "2026-12-01",
+   "s1": "12:00",
+   "s2": "18:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23066.html?k=takvim",
+   "yer": "İşletme Fakültesi Konferans Salonu",
+   "key": "23066@2026-12-01",
+   "ilk_gorulme": "2026-11-30T22:27:04+03:00"
   },
   {
    "id": 22940,
@@ -46,6 +74,34 @@
    "ilk_gorulme": "2026-11-20T19:31:20+03:00"
   },
   {
+   "id": 23063,
+   "ad": "Gençleri Harekete Geçirme Rehberi",
+   "sahip": "Eğitim ve Kültür Kulübü",
+   "tur": "Konferans",
+   "bas": "2026-12-02",
+   "bit": "2026-12-02",
+   "s1": "12:30",
+   "s2": "15:30",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23063.html?k=takvim",
+   "yer": "Atatürk Eğitim Fakültesi Konferans Salonu",
+   "key": "23063@2026-12-02",
+   "ilk_gorulme": "2026-11-30T22:27:04+03:00"
+  },
+  {
+   "id": 23059,
+   "ad": "Summit Of Succes",
+   "sahip": "Küresel Diplomasi Kulübü",
+   "tur": "Panel",
+   "bas": "2026-12-02",
+   "bit": "2026-12-02",
+   "s1": "13:00",
+   "s2": "15:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23059.html?k=takvim",
+   "yer": "Siyasal Bilgiler Fakültesi Konferans Salonu",
+   "key": "23059@2026-12-02",
+   "ilk_gorulme": "2026-11-30T22:27:04+03:00"
+  },
+  {
    "id": 22607,
    "ad": "Hariciye Mektebi",
    "sahip": "Anadolu Gençlik Kulübü",
@@ -60,6 +116,20 @@
    "ilk_gorulme": "2026-11-12T03:13:04+03:00"
   },
   {
+   "id": 23074,
+   "ad": "Almanya ve İtalya'da Eğitim",
+   "sahip": "Avrupa Gençlik Parlamentosu Kulübü",
+   "tur": "Söyleşi/Sohbet",
+   "bas": "2026-12-03",
+   "bit": "2026-12-03",
+   "s1": "14:00",
+   "s2": "17:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23074.html?k=takvim",
+   "yer": "İşletme Fakültesi Konferans Salonu",
+   "key": "23074@2026-12-03",
+   "ilk_gorulme": "2026-11-30T22:27:04+03:00"
+  },
+  {
    "id": 23041,
    "ad": "Quiz Day: Kasım Ayı Kültür Keşfi",
    "sahip": "Duvarsız Öğrenme Kulübü",
@@ -72,6 +142,34 @@
    "yer": "Atatürk Eğitim Fakültesi A2 Binası Z13 nolu derslik)",
    "key": "23041@2026-12-04",
    "ilk_gorulme": "2026-11-29T02:04:58+03:00"
+  },
+  {
+   "id": 23072,
+   "ad": "Şönil Çiçek Atölyesi",
+   "sahip": "İyiliğin Geleceği Kulübü",
+   "tur": "Workshop",
+   "bas": "2026-12-07",
+   "bit": "2026-12-07",
+   "s1": "11:00",
+   "s2": "12:30",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23072.html?k=takvim",
+   "yer": "Atatürk Eğitim A4 Z04 nolu derslik",
+   "key": "23072@2026-12-07",
+   "ilk_gorulme": "2026-11-30T22:27:04+03:00"
+  },
+  {
+   "id": 23085,
+   "ad": "Career With Qnb",
+   "sahip": "Yönetim Kulübü",
+   "tur": "Kariyer Günleri",
+   "bas": "2026-12-07",
+   "bit": "2026-12-07",
+   "s1": "13:00",
+   "s2": "15:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23085.html?k=takvim",
+   "yer": "İşletme Fakültesi Konferans Salonu",
+   "key": "23085@2026-12-07",
+   "ilk_gorulme": "2026-11-30T22:27:04+03:00"
   },
   {
    "id": 22607,
