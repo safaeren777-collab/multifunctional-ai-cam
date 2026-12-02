@@ -1,36 +1,8 @@
 {
- "guncelleme": "2026-12-01T20:00:05+03:00",
- "bas": "2026-12-01",
- "bit": "2026-12-22",
+ "guncelleme": "2026-12-02T23:00:14+03:00",
+ "bas": "2026-12-02",
+ "bit": "2026-12-23",
  "etkinlikler": [
-  {
-   "id": 23076,
-   "ad": "Duygularımla Temasta: Dışavurumcu Sanat Terapileri Temelli Atölyesi",
-   "sahip": "Cansağlığı Kulübü",
-   "tur": "Dinleti",
-   "bas": "2026-12-01",
-   "bit": "2026-12-01",
-   "s1": "10:30",
-   "s2": "12:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23076.html?k=takvim",
-   "yer": "Genç Ofis",
-   "key": "23076@2026-12-01",
-   "ilk_gorulme": "2026-11-30T22:27:04+03:00"
-  },
-  {
-   "id": 23066,
-   "ad": "Kolektiva Girişimcilik ve İşletme Zirvesi",
-   "sahip": "Kolektif Ağ Kulübü",
-   "tur": "Panel",
-   "bas": "2026-12-01",
-   "bit": "2026-12-01",
-   "s1": "12:00",
-   "s2": "18:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23066.html?k=takvim",
-   "yer": "İşletme Fakültesi Konferans Salonu",
-   "key": "23066@2026-12-01",
-   "ilk_gorulme": "2026-11-30T22:27:04+03:00"
-  },
   {
    "id": 22940,
    "ad": "Canva Eğitimi ( Akademik Çalışmalar)",
@@ -128,6 +100,20 @@
    "yer": "Atatürk Eğitim Fakültesi A2 Binası Z13 nolu derslik)",
    "key": "23041@2026-12-04",
    "ilk_gorulme": "2026-11-29T02:04:58+03:00"
+  },
+  {
+   "id": 23110,
+   "ad": "CV ve Motivasyon Mektubu Hazırlama Atölyesi + Mülakat Simülasyonu",
+   "sahip": "Almanca İşletme ve İşletme Enformatiği Kulübü",
+   "tur": "Eğitim",
+   "bas": "2026-12-04",
+   "bit": "2026-12-04",
+   "s1": "15:00",
+   "s2": "17:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23110.html?k=takvim",
+   "yer": "İşletme Fakültesi I1 Z04",
+   "key": "23110@2026-12-04",
+   "ilk_gorulme": "2026-12-02T23:00:14+03:00"
   },
   {
    "id": 23072,
