@@ -1,50 +1,8 @@
 {
- "guncelleme": "2026-12-08T21:51:22+03:00",
- "bas": "2026-12-08",
- "bit": "2026-12-29",
+ "guncelleme": "2026-12-09T05:55:32+03:00",
+ "bas": "2026-12-09",
+ "bit": "2026-12-30",
  "etkinlikler": [
-  {
-   "id": 23201,
-   "ad": "Insurance Summit",
-   "sahip": "Marmara Aktüerya ve Risk Kulübü",
-   "tur": "Seminer",
-   "bas": "2026-12-08",
-   "bit": "2026-12-08",
-   "s1": "10:00",
-   "s2": "15:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23201.html?k=takvim",
-   "yer": "İşletme Fakültesi Konferans Salonu",
-   "key": "23201@2026-12-08",
-   "ilk_gorulme": "2026-12-08T21:51:22+03:00"
-  },
-  {
-   "id": 23192,
-   "ad": "Ecodemy: Vanya Dayı Eser İncelemesi",
-   "sahip": "Marmara Üniversitesi Ekonomi ve Girişimcilik Kulübü",
-   "tur": "Kitap Tahlili",
-   "bas": "2026-12-08",
-   "bit": "2026-12-08",
-   "s1": "12:00",
-   "s2": "14:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23192.html?k=takvim",
-   "yer": "K2 Binası 203 Numaralı Türkçe İktisat Toplantı Salonu",
-   "key": "23192@2026-12-08",
-   "ilk_gorulme": "2026-12-08T21:51:22+03:00"
-  },
-  {
-   "id": 23177,
-   "ad": "Dedektiflik Temalı İnteraktif Tiyatro Etkinliği",
-   "sahip": "Marmara Siyaset Bilimi Kulübü",
-   "tur": "Tiyatro Gösterisi",
-   "bas": "2026-12-08",
-   "bit": "2026-12-08",
-   "s1": "17:00",
-   "s2": "19:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23177.html?k=takvim",
-   "yer": "320 Nolu Toplantı Odası",
-   "key": "23177@2026-12-08",
-   "ilk_gorulme": "2026-12-08T21:51:22+03:00"
-  },
   {
    "id": 23213,
    "ad": "Atatürk Eğitim Fakültesi Fizik Eğitimi Kulübü Tanışma ve Danışma Toplantısı",
