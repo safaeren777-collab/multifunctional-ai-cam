@@ -1,50 +1,8 @@
 {
- "guncelleme": "2026-12-09T05:55:32+03:00",
- "bas": "2026-12-09",
- "bit": "2026-12-30",
+ "guncelleme": "2026-12-10T13:17:10+03:00",
+ "bas": "2026-12-10",
+ "bit": "2026-12-31",
  "etkinlikler": [
-  {
-   "id": 23213,
-   "ad": "Atatürk Eğitim Fakültesi Fizik Eğitimi Kulübü Tanışma ve Danışma Toplantısı",
-   "sahip": "Atatürk Eğitim Fakültesi Fizik Eğitimi Kulübü",
-   "tur": "Toplantı",
-   "bas": "2026-12-09",
-   "bit": "2026-12-09",
-   "s1": "12:30",
-   "s2": "15:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23213.html?k=takvim",
-   "yer": "A1 blok 101",
-   "key": "23213@2026-12-09",
-   "ilk_gorulme": "2026-12-08T21:51:22+03:00"
-  },
-  {
-   "id": 23202,
-   "ad": "Serdar Oal ile Saatler Üzerine",
-   "sahip": "Marmara Saat Kulübü",
-   "tur": "Söyleşi/Sohbet",
-   "bas": "2026-12-09",
-   "bit": "2026-12-09",
-   "s1": "13:00",
-   "s2": "15:30",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23202.html?k=takvim",
-   "yer": "İşletme Fakültesi Konferans Salonu",
-   "key": "23202@2026-12-09",
-   "ilk_gorulme": "2026-12-08T21:51:22+03:00"
-  },
-  {
-   "id": 23174,
-   "ad": "Havel Speaking, Can You Hear Me?",
-   "sahip": "Uluslararası İlişkiler Kulübü",
-   "tur": "Film Gösterimi",
-   "bas": "2026-12-09",
-   "bit": "2026-12-09",
-   "s1": "14:00",
-   "s2": "17:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23174.html?k=takvim",
-   "yer": "Siyasal Bilgiler Fakültesi Konferans Salonu",
-   "key": "23174@2026-12-09",
-   "ilk_gorulme": "2026-12-08T21:51:22+03:00"
-  },
   {
    "id": 23183,
    "ad": "University Forum 2026",
