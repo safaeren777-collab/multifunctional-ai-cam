@@ -1,22 +1,8 @@
 {
- "guncelleme": "2026-12-11T23:00:05+03:00",
- "bas": "2026-12-11",
- "bit": "2027-01-01",
+ "guncelleme": "2026-12-12T16:33:44+03:00",
+ "bas": "2026-12-12",
+ "bit": "2027-01-02",
  "etkinlikler": [
-  {
-   "id": 23183,
-   "ad": "University Forum 2026",
-   "sahip": "Avrupa Gençlik Parlamentosu Kulübü",
-   "tur": "Çalıştay",
-   "bas": "2026-12-11",
-   "bit": "2026-12-11",
-   "s1": "09:00",
-   "s2": "21:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23183.html?k=takvim",
-   "yer": "I2-233, I2-213, I2-203, I2-109, I2 -1. Kat (fuaye alanı), I2-Z06, I2-Z08, I2-Z10, I2-102, I2-104, I2-127, I2-214, I2-216, I2-217, I2-232",
-   "key": "23183@2026-12-11",
-   "ilk_gorulme": "2026-12-08T21:51:22+03:00"
-  },
   {
    "id": 23183,
    "ad": "University Forum 2026",
