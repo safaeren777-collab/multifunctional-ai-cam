@@ -1,22 +1,8 @@
 {
- "guncelleme": "2026-12-13T02:00:07+03:00",
- "bas": "2026-12-13",
- "bit": "2027-01-03",
+ "guncelleme": "2026-12-14T02:00:05+03:00",
+ "bas": "2026-12-14",
+ "bit": "2027-01-04",
  "etkinlikler": [
-  {
-   "id": 23183,
-   "ad": "University Forum 2026",
-   "sahip": "Avrupa Gençlik Parlamentosu Kulübü",
-   "tur": "Çalıştay",
-   "bas": "2026-12-13",
-   "bit": "2026-12-13",
-   "s1": "09:00",
-   "s2": "21:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23183.html?k=takvim",
-   "yer": "ı2 -1. kat fuaye alanı ve konferans salonu",
-   "key": "23183@2026-12-13",
-   "ilk_gorulme": "2026-12-08T21:51:22+03:00"
-  },
   {
    "id": 23143,
    "ad": "Fransızca Öğretmenliği Tiyatro Gösterisi",
