@@ -1,22 +1,8 @@
 {
- "guncelleme": "2026-12-14T02:00:05+03:00",
- "bas": "2026-12-14",
- "bit": "2027-01-04",
+ "guncelleme": "2026-12-15T02:00:04+03:00",
+ "bas": "2026-12-15",
+ "bit": "2027-01-05",
  "etkinlikler": [
-  {
-   "id": 23143,
-   "ad": "Fransızca Öğretmenliği Tiyatro Gösterisi",
-   "sahip": "Atatürk Eğitim Fakültesi",
-   "tur": "Tiyatro Gösterisi",
-   "bas": "2026-12-14",
-   "bit": "2026-12-14",
-   "s1": "13:00",
-   "s2": "16:30",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23143.html?k=takvim",
-   "yer": "Atatürk Eğitim Fakültesi Konferans Salonu",
-   "key": "23143@2026-12-14",
-   "ilk_gorulme": "2026-12-06T02:12:10+03:00"
-  },
   {
    "id": 23249,
    "ad": "Lider Mezunlar Zirvesi",
