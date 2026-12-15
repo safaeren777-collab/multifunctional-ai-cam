@@ -1,22 +1,8 @@
 {
- "guncelleme": "2026-12-15T02:00:04+03:00",
- "bas": "2026-12-15",
- "bit": "2027-01-05",
+ "guncelleme": "2026-12-16T00:05:06+03:00",
+ "bas": "2026-12-16",
+ "bit": "2027-01-06",
  "etkinlikler": [
-  {
-   "id": 23249,
-   "ad": "Lider Mezunlar Zirvesi",
-   "sahip": "Marmara Liderlik Kulübü",
-   "tur": "Konferans",
-   "bas": "2026-12-15",
-   "bit": "2026-12-15",
-   "s1": "10:00",
-   "s2": "16:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23249.html?k=takvim",
-   "yer": "İşletme Fakültesi Konferans Salonu",
-   "key": "23249@2026-12-15",
-   "ilk_gorulme": "2026-12-11T23:00:05+03:00"
-  },
   {
    "id": 23198,
    "ad": "Winter Open Finals",
@@ -46,6 +32,20 @@
    "ilk_gorulme": "2026-12-11T23:00:05+03:00"
   },
   {
+   "id": 23313,
+   "ad": "Mıss Talks Fairconsulting24",
+   "sahip": "Yönetim Bilişim Sistemleri Kulübü",
+   "tur": "Söyleşi/Sohbet",
+   "bas": "2026-12-16",
+   "bit": "2026-12-16",
+   "s1": "18:30",
+   "s2": "20:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23313.html?k=takvim",
+   "yer": "RTE Genç Ofis",
+   "key": "23313@2026-12-16",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
+  },
+  {
    "id": 23246,
    "ad": "Hayal Panosu Atölyesi",
    "sahip": "İyiliğin Geleceği Kulübü",
@@ -72,6 +72,20 @@
    "yer": "Siyasal Bilgiler Fakültesi - 138 numaralı oda",
    "key": "22607@2026-12-17",
    "ilk_gorulme": "2026-11-29T02:04:58+03:00"
+  },
+  {
+   "id": 23302,
+   "ad": "Doruk Ünlü ile Saatçiliğin Geleceği",
+   "sahip": "Marmara Saat Kulübü",
+   "tur": "Söyleşi/Sohbet",
+   "bas": "2026-12-17",
+   "bit": "2026-12-17",
+   "s1": "13:00",
+   "s2": "15:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23302.html?k=takvim",
+   "yer": "İşletme Fakültesi Konferans Salonu",
+   "key": "23302@2026-12-17",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
   },
   {
    "id": 23243,
@@ -116,6 +130,76 @@
    "ilk_gorulme": "2026-12-11T23:00:05+03:00"
   },
   {
+   "id": 23318,
+   "ad": "İspanya Seçimleri ve Avrupa Siyaseti",
+   "sahip": "Türk Frankofoni Kültür Akademisi Kulübü",
+   "tur": "Konferans",
+   "bas": "2026-12-21",
+   "bit": "2026-12-21",
+   "s1": "13:00",
+   "s2": "14:30",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23318.html?k=takvim",
+   "yer": "Siyasal Bilgiler Fakültesi Konferans Salonu",
+   "key": "23318@2026-12-21",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
+  },
+  {
+   "id": 23324,
+   "ad": "Sanatla Öz-farkındalık Atölyesi: İçimdeki ve Dışımdaki Ben",
+   "sahip": "Eğitim ve Kültür Kulübü",
+   "tur": "Workshop",
+   "bas": "2026-12-21",
+   "bit": "2026-12-21",
+   "s1": "13:00",
+   "s2": "14:30",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23324.html?k=takvim",
+   "yer": "A3 Binası 3. Kat 316 nolu oda",
+   "key": "23324@2026-12-21",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
+  },
+  {
+   "id": 23332,
+   "ad": "Bir Atkı da Senden!",
+   "sahip": "Sınıf Öğretmenliği Kulübü",
+   "tur": "Sosyal Sorumluluk",
+   "bas": "2026-12-21",
+   "bit": "2026-12-21",
+   "s1": "13:00",
+   "s2": "16:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23332.html?k=takvim",
+   "yer": "RTE Külliyesi Genç Ofis",
+   "key": "23332@2026-12-21",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
+  },
+  {
+   "id": 23327,
+   "ad": "Gelişim Günleri",
+   "sahip": "Psikoloji ve Gelişim Kulübü",
+   "tur": "Eğitim",
+   "bas": "2026-12-22",
+   "bit": "2026-12-23",
+   "s1": "09:00",
+   "s2": "15:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23327.html?k=takvim",
+   "yer": "Atatürk Eğitim Fakültesi Konferans Salonu",
+   "key": "23327@2026-12-22",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
+  },
+  {
+   "id": 23330,
+   "ad": "ELT Lounge With Assoc. Prof. Ayşe Yılmaz Virlan",
+   "sahip": "Yabancı Diller Kulübü",
+   "tur": "Söyleşi/Sohbet",
+   "bas": "2026-12-23",
+   "bit": "2026-12-23",
+   "s1": "12:00",
+   "s2": "13:30",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23330.html?k=takvim",
+   "yer": "Atatürk Eğitim Fakültesi A5 binası",
+   "key": "23330@2026-12-23",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
+  },
+  {
    "id": 23244,
    "ad": "Nimet Olcar ile Diksiyon ve Hitabetin Önemi",
    "sahip": "Türk Dili, Edebiyatı ve Kültür Araştırmaları Kulübü",
@@ -128,6 +212,48 @@
    "yer": "A4 Binası Konferans Salonu",
    "key": "23244@2026-12-23",
    "ilk_gorulme": "2026-12-11T23:00:05+03:00"
+  },
+  {
+   "id": 23331,
+   "ad": "Ecodemy: There Will Be Blood Film Analizi",
+   "sahip": "Marmara Üniversitesi Ekonomi ve Girişimcilik Kulübü",
+   "tur": "Film Gösterimi",
+   "bas": "2026-12-24",
+   "bit": "2026-12-24",
+   "s1": "11:30",
+   "s2": "13:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23331.html?k=takvim",
+   "yer": "İktisat Fakültesi K2-223 Türkçe İktisat Programı Toplantı Salonu",
+   "key": "23331@2026-12-24",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
+  },
+  {
+   "id": 23304,
+   "ad": "International Culture Day",
+   "sahip": "Yabancı Diller Kulübü",
+   "tur": "Kültür/Sanat Etkinlikleri",
+   "bas": "2026-12-24",
+   "bit": "2026-12-24",
+   "s1": "12:00",
+   "s2": "13:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23304.html?k=takvim",
+   "yer": "Atatürk Eğitim Fakültesi A5 Binası Zemin Kat Boş Alan",
+   "key": "23304@2026-12-24",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
+  },
+  {
+   "id": 23328,
+   "ad": "Bir İnsan Kaç Hikâye Taşır",
+   "sahip": "Eğitim ve Kültür Kulübü",
+   "tur": "Konferans",
+   "bas": "2026-12-24",
+   "bit": "2026-12-24",
+   "s1": "12:30",
+   "s2": "15:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23328.html?k=takvim",
+   "yer": "Atatürk Eğitim Fakültesi Konferans Salonu",
+   "key": "23328@2026-12-24",
+   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
   },
   {
    "id": 23260,
