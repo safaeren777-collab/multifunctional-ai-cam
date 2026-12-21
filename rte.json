@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T02:00:04+03:00",
+ "guncelleme": "2026-12-21T23:57:42+03:00",
  "bas": "2026-12-21",
  "bit": "2027-01-11",
  "etkinlikler": [
@@ -88,6 +88,34 @@
    "ilk_gorulme": "2026-12-17T21:46:07+03:00"
   },
   {
+   "id": 23405,
+   "ad": "Vision Board Atölyesi",
+   "sahip": "Yedi Hilal Marmara Kulübü",
+   "tur": "Workshop",
+   "bas": "2026-12-22",
+   "bit": "2026-12-22",
+   "s1": "15:00",
+   "s2": "17:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23405.html?k=takvim",
+   "yer": "Külliye Genç ofis",
+   "key": "23405@2026-12-22",
+   "ilk_gorulme": "2026-12-21T23:57:42+03:00"
+  },
+  {
+   "id": 23411,
+   "ad": "İnnovative Chain",
+   "sahip": "Marmara İnovasyon Kulübü",
+   "tur": "Yarışma (Düzenleme)",
+   "bas": "2026-12-23",
+   "bit": "2026-12-23",
+   "s1": "11:00",
+   "s2": "14:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23411.html?k=takvim",
+   "yer": "İşletme Binası I2 128 nolu derslik",
+   "key": "23411@2026-12-23",
+   "ilk_gorulme": "2026-12-21T23:57:42+03:00"
+  },
+  {
    "id": 23330,
    "ad": "ELT Lounge With Assoc. Prof. Ayşe Yılmaz Virlan",
    "sahip": "Yabancı Diller Kulübü",
@@ -100,6 +128,20 @@
    "yer": "Atatürk Eğitim Fakültesi A5 binası",
    "key": "23330@2026-12-23",
    "ilk_gorulme": "2026-12-16T00:05:06+03:00"
+  },
+  {
+   "id": 23396,
+   "ad": "Progress With Vision",
+   "sahip": "Yönetim Kulübü",
+   "tur": "Eğitim",
+   "bas": "2026-12-23",
+   "bit": "2026-12-23",
+   "s1": "15:00",
+   "s2": "17:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23396.html?k=takvim",
+   "yer": "I2 Binası 102 nolu derslik",
+   "key": "23396@2026-12-23",
+   "ilk_gorulme": "2026-12-21T23:57:42+03:00"
   },
   {
    "id": 23244,
@@ -172,6 +214,20 @@
    "ilk_gorulme": "2026-12-16T00:05:06+03:00"
   },
   {
+   "id": 23408,
+   "ad": "Geleceğe İz Bırak: Yeni Yıl Kendin Yap Atölyesi",
+   "sahip": "Kadın Hakları Kulübü",
+   "tur": "Workshop",
+   "bas": "2026-12-24",
+   "bit": "2026-12-24",
+   "s1": "17:00",
+   "s2": "20:00",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23408.html?k=takvim",
+   "yer": "Külliye Genç Ofis",
+   "key": "23408@2026-12-24",
+   "ilk_gorulme": "2026-12-21T23:57:42+03:00"
+  },
+  {
    "id": 23260,
    "ad": "Film Gecemiz: The Wave",
    "sahip": "Sivil Savunma Kulübü",
@@ -198,6 +254,20 @@
    "yer": "A4 Binası, Fuaye Alanı",
    "key": "23353@2026-12-28",
    "ilk_gorulme": "2026-12-17T21:46:07+03:00"
+  },
+  {
+   "id": 23398,
+   "ad": "Alumnus Meeting With Meriç Sobutay",
+   "sahip": "Yabancı Diller Kulübü",
+   "tur": "Kariyer Günleri",
+   "bas": "2026-12-29",
+   "bit": "2026-12-29",
+   "s1": "13:30",
+   "s2": "16:30",
+   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23398.html?k=takvim",
+   "yer": "Atatürk Eğitim Fakültesi Konferans Salonu",
+   "key": "23398@2026-12-29",
+   "ilk_gorulme": "2026-12-21T23:57:42+03:00"
   }
  ]
 }
