@@ -1,50 +1,8 @@
 {
- "guncelleme": "2026-12-22T03:07:33+03:00",
- "bas": "2026-12-22",
- "bit": "2027-01-12",
+ "guncelleme": "2026-12-23T02:00:03+03:00",
+ "bas": "2026-12-23",
+ "bit": "2027-01-13",
  "etkinlikler": [
-  {
-   "id": 23327,
-   "ad": "Gelişim Günleri",
-   "sahip": "Psikoloji ve Gelişim Kulübü",
-   "tur": "Eğitim",
-   "bas": "2026-12-22",
-   "bit": "2026-12-23",
-   "s1": "09:00",
-   "s2": "15:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23327.html?k=takvim",
-   "yer": "Atatürk Eğitim Fakültesi Konferans Salonu",
-   "key": "23327@2026-12-22",
-   "ilk_gorulme": "2026-12-16T00:05:06+03:00"
-  },
-  {
-   "id": 23355,
-   "ad": "Dışişleri Kariyerine Hazır Mısınız?",
-   "sahip": "Küresel Diplomasi Kulübü",
-   "tur": "Söyleşi/Sohbet",
-   "bas": "2026-12-22",
-   "bit": "2026-12-22",
-   "s1": "14:00",
-   "s2": "16:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23355.html?k=takvim",
-   "yer": "Siyasal Bilgiler Fakültesi Konferans Salonu",
-   "key": "23355@2026-12-22",
-   "ilk_gorulme": "2026-12-17T21:46:07+03:00"
-  },
-  {
-   "id": 23405,
-   "ad": "Vision Board Atölyesi",
-   "sahip": "Yedi Hilal Marmara Kulübü",
-   "tur": "Workshop",
-   "bas": "2026-12-22",
-   "bit": "2026-12-22",
-   "s1": "15:00",
-   "s2": "17:00",
-   "url": "https://esks.marmara.edu.tr/rezervasyon/etkinlik-23405.html?k=takvim",
-   "yer": "Külliye Genç ofis",
-   "key": "23405@2026-12-22",
-   "ilk_gorulme": "2026-12-21T23:57:42+03:00"
-  },
   {
    "id": 23411,
    "ad": "İnnovative Chain",
